@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import ProfilePic from'../Assests/profile.png'; 
 
 export default function About() {
   return (
@@ -13,7 +14,7 @@ export default function About() {
           <img 
             className="w-full h-full object-cover grayscale contrast-125 opacity-80 mix-blend-screen" 
             alt="Dinitha Thewmika"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAElU9J9qMrqIA3w7O8O0r6l4_4EkkbViqgfxr2N1qotrHZnx9RKdSUW8A4Pa4inMKSIGeQfkQXjIMN1BYhfyGUoTS3Stx-J1SJ1daR_0Dfh-wHNibjzRprTjLO76RGfwdGbNrUf9oqGnrGt9qpbu14jAt3OnCW46ak7uNAGtm3pRIs4im6AQBbBClvoE0YYXSFc1gaAihN6dfSPoXGqg_s2vBWBs-8RPraxmo0ZtaA1yPtKajYMZXwRkjMD7J7vURiGzwpY49IqQKr" 
+            src={ProfilePic}
           />
         </motion.div>
         <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-primary/20 -z-10 blur-[80px]" />
