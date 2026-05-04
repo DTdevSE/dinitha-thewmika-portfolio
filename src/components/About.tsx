@@ -1,6 +1,6 @@
 
 import { motion } from 'framer-motion';
-import ProfilePic from '../assets/profile.png';
+import ProfilePic from '../assets/profile.png'; 
 
 export default function About() {
   return (
